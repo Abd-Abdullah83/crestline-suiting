@@ -1,0 +1,739 @@
+[
+  {
+    "id": "tp-001",
+    "name": "Navy Two-Piece Business Suit",
+    "category": "two-piece",
+    "tags": [
+      "business",
+      "new-arrivals"
+    ],
+    "fabric": "Super 120s wool-blend suiting",
+    "colors": [
+      "Navy",
+      "Charcoal",
+      "Black"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46",
+      "48"
+    ],
+    "weight": "1.4kg",
+    "description": "A precision-tailored two-piece suit in fine wool-blend cloth \u2014 clean lines, a soft-structured shoulder, and a half-canvas construction that holds its shape through daily wear. Cut for slim, regular or classic fit on request.",
+    "swatch": "linear-gradient(160deg,#0B1420,#16273B 55%,#A9832F 140%)",
+    "gallery": [
+      "linear-gradient(160deg,#0B1420,#16273B 55%,#A9832F 140%)",
+      "linear-gradient(40deg,#0B1420,#16273B 55%,#A9832F 140%)",
+      "linear-gradient(260deg,#0B1420,#16273B 55%,#A9832F 140%)"
+    ],
+    "colorGalleries": {
+      "Navy": [
+        "linear-gradient(160deg,#0B1420,#16273B 55%,#A9832F 140%)",
+        "linear-gradient(40deg,#0B1420,#16273B 55%,#A9832F 140%)",
+        "linear-gradient(260deg,#0B1420,#16273B 55%,#A9832F 140%)"
+      ],
+      "Charcoal": [
+        "linear-gradient(160deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+        "linear-gradient(40deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+        "linear-gradient(260deg,#10151C,#2B2E33 55%,#A9832F 140%)"
+      ],
+      "Black": [
+        "linear-gradient(160deg,#0B1420,#10151C 50%,#A9832F 150%)",
+        "linear-gradient(40deg,#0B1420,#10151C 50%,#A9832F 150%)",
+        "linear-gradient(260deg,#0B1420,#10151C 50%,#A9832F 150%)"
+      ]
+    },
+    "stock": "in-stock"
+  },
+  {
+    "id": "tp-002",
+    "name": "Charcoal Slim-Fit Two-Piece Suit",
+    "category": "two-piece",
+    "tags": [
+      "slim-fit"
+    ],
+    "fabric": "Cotton-wool blend suiting",
+    "colors": [
+      "Charcoal",
+      "Grey",
+      "Navy"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "weight": "1.3kg",
+    "description": "A narrower shoulder line and tapered leg for a modern slim silhouette, without losing the structure of proper tailoring. Fully lined jacket, flat-front trouser.",
+    "swatch": "linear-gradient(160deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+    "gallery": [
+      "linear-gradient(160deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+      "linear-gradient(40deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+      "linear-gradient(260deg,#10151C,#2B2E33 55%,#A9832F 140%)"
+    ],
+    "colorGalleries": {
+      "Charcoal": [
+        "linear-gradient(160deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+        "linear-gradient(40deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+        "linear-gradient(260deg,#10151C,#2B2E33 55%,#A9832F 140%)"
+      ],
+      "Grey": [
+        "linear-gradient(160deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+        "linear-gradient(40deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+        "linear-gradient(260deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)"
+      ],
+      "Navy": [
+        "linear-gradient(160deg,#0B1420,#16273B 55%,#A9832F 140%)",
+        "linear-gradient(40deg,#0B1420,#16273B 55%,#A9832F 140%)",
+        "linear-gradient(260deg,#0B1420,#16273B 55%,#A9832F 140%)"
+      ]
+    },
+    "stock": "in-stock"
+  },
+  {
+    "id": "tp-003",
+    "name": "Tan Regular-Fit Two-Piece Suit",
+    "category": "two-piece",
+    "tags": [
+      "regular-fit"
+    ],
+    "fabric": "Linen-cotton blend",
+    "colors": [
+      "Tan",
+      "Beige",
+      "Light Grey"
+    ],
+    "sizes": [
+      "38",
+      "40",
+      "42",
+      "44",
+      "46",
+      "48"
+    ],
+    "weight": "1.2kg",
+    "description": "A breathable linen-cotton two-piece built for warm-climate comfort, cut to a relaxed regular fit through the chest and waist.",
+    "swatch": "linear-gradient(160deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+    "gallery": [
+      "linear-gradient(160deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+      "linear-gradient(40deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+      "linear-gradient(260deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)"
+    ],
+    "colorGalleries": {
+      "Tan": [
+        "linear-gradient(160deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+        "linear-gradient(40deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+        "linear-gradient(260deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)"
+      ],
+      "Beige": [
+        "linear-gradient(160deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+        "linear-gradient(40deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+        "linear-gradient(260deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)"
+      ],
+      "Light Grey": [
+        "linear-gradient(160deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+        "linear-gradient(40deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+        "linear-gradient(260deg,#10151C,#2B2E33 55%,#A9832F 140%)"
+      ]
+    },
+    "stock": "in-stock"
+  },
+  {
+    "id": "thp-001",
+    "name": "Navy Three-Piece Suit with Waistcoat",
+    "category": "three-piece",
+    "tags": [
+      "business",
+      "classic-fit"
+    ],
+    "fabric": "Super 130s wool suiting",
+    "colors": [
+      "Navy",
+      "Charcoal"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46",
+      "48"
+    ],
+    "weight": "1.8kg",
+    "description": "Jacket, trouser and matching waistcoat cut from the same bolt of fine wool \u2014 a classic three-piece silhouette suited to boardrooms and formal occasions alike.",
+    "swatch": "linear-gradient(160deg,#0A121C,#131F2E 60%,#28405A 150%)",
+    "gallery": [
+      "linear-gradient(160deg,#0A121C,#131F2E 60%,#28405A 150%)",
+      "linear-gradient(40deg,#0A121C,#131F2E 60%,#28405A 150%)",
+      "linear-gradient(260deg,#0A121C,#131F2E 60%,#28405A 150%)"
+    ],
+    "colorGalleries": {
+      "Navy": [
+        "linear-gradient(160deg,#0A121C,#131F2E 60%,#28405A 150%)",
+        "linear-gradient(40deg,#0A121C,#131F2E 60%,#28405A 150%)",
+        "linear-gradient(260deg,#0A121C,#131F2E 60%,#28405A 150%)"
+      ],
+      "Charcoal": [
+        "linear-gradient(160deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+        "linear-gradient(40deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+        "linear-gradient(260deg,#10151C,#2B2E33 55%,#A9832F 140%)"
+      ]
+    },
+    "stock": "in-stock"
+  },
+  {
+    "id": "thp-002",
+    "name": "Burgundy Three-Piece Groom Suit",
+    "category": "three-piece",
+    "tags": [
+      "classic-fit",
+      "new-arrivals"
+    ],
+    "fabric": "Wool-silk blend suiting",
+    "colors": [
+      "Burgundy",
+      "Navy",
+      "Black"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "weight": "1.9kg",
+    "description": "A statement three-piece for wedding and groom-wear orders, with a subtle wool-silk sheen and a fitted waistcoat for a defined silhouette under the jacket.",
+    "swatch": "linear-gradient(160deg,#12202E,#5A2230 55%,#C7A55B 140%)",
+    "gallery": [
+      "linear-gradient(160deg,#12202E,#5A2230 55%,#C7A55B 140%)",
+      "linear-gradient(40deg,#12202E,#5A2230 55%,#C7A55B 140%)",
+      "linear-gradient(260deg,#12202E,#5A2230 55%,#C7A55B 140%)"
+    ],
+    "colorGalleries": {
+      "Burgundy": [
+        "linear-gradient(160deg,#12202E,#5A2230 55%,#C7A55B 140%)",
+        "linear-gradient(40deg,#12202E,#5A2230 55%,#C7A55B 140%)",
+        "linear-gradient(260deg,#12202E,#5A2230 55%,#C7A55B 140%)"
+      ],
+      "Navy": [
+        "linear-gradient(160deg,#0B1420,#16273B 55%,#A9832F 140%)",
+        "linear-gradient(40deg,#0B1420,#16273B 55%,#A9832F 140%)",
+        "linear-gradient(260deg,#0B1420,#16273B 55%,#A9832F 140%)"
+      ],
+      "Black": [
+        "linear-gradient(160deg,#0B1420,#10151C 50%,#A9832F 150%)",
+        "linear-gradient(40deg,#0B1420,#10151C 50%,#A9832F 150%)",
+        "linear-gradient(260deg,#0B1420,#10151C 50%,#A9832F 150%)"
+      ]
+    },
+    "stock": "in-stock"
+  },
+  {
+    "id": "sb-001",
+    "name": "Single Breasted Navy Blazer Suit",
+    "category": "single-breasted",
+    "tags": [
+      "business",
+      "regular-fit"
+    ],
+    "fabric": "Wool-blend twill",
+    "colors": [
+      "Navy",
+      "Charcoal",
+      "Grey"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46",
+      "48"
+    ],
+    "weight": "1.3kg",
+    "description": "A two-button single breasted jacket with notch lapel, paired with a flat-front trouser \u2014 the standard-bearer of everyday formal wear, built to order.",
+    "swatch": "linear-gradient(160deg,#0B1420,#16273B 55%,#A9832F 140%)",
+    "gallery": [
+      "linear-gradient(160deg,#0B1420,#16273B 55%,#A9832F 140%)",
+      "linear-gradient(40deg,#0B1420,#16273B 55%,#A9832F 140%)",
+      "linear-gradient(260deg,#0B1420,#16273B 55%,#A9832F 140%)"
+    ],
+    "colorGalleries": {
+      "Navy": [
+        "linear-gradient(160deg,#0B1420,#16273B 55%,#A9832F 140%)",
+        "linear-gradient(40deg,#0B1420,#16273B 55%,#A9832F 140%)",
+        "linear-gradient(260deg,#0B1420,#16273B 55%,#A9832F 140%)"
+      ],
+      "Charcoal": [
+        "linear-gradient(160deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+        "linear-gradient(40deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+        "linear-gradient(260deg,#10151C,#2B2E33 55%,#A9832F 140%)"
+      ],
+      "Grey": [
+        "linear-gradient(160deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+        "linear-gradient(40deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+        "linear-gradient(260deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)"
+      ]
+    },
+    "stock": "in-stock"
+  },
+  {
+    "id": "sb-002",
+    "name": "Grey Single Breasted Suit",
+    "category": "single-breasted",
+    "tags": [
+      "slim-fit"
+    ],
+    "fabric": "Cotton-wool blend",
+    "colors": [
+      "Grey",
+      "Light Grey",
+      "Navy"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "weight": "1.2kg",
+    "description": "A lightweight single breasted suit in a soft grey tone, cut slim through the body with a natural shoulder line.",
+    "swatch": "linear-gradient(160deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+    "gallery": [
+      "linear-gradient(160deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+      "linear-gradient(40deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+      "linear-gradient(260deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)"
+    ],
+    "colorGalleries": {
+      "Grey": [
+        "linear-gradient(160deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+        "linear-gradient(40deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+        "linear-gradient(260deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)"
+      ],
+      "Light Grey": [
+        "linear-gradient(160deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+        "linear-gradient(40deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+        "linear-gradient(260deg,#10151C,#2B2E33 55%,#A9832F 140%)"
+      ],
+      "Navy": [
+        "linear-gradient(160deg,#0B1420,#16273B 55%,#A9832F 140%)",
+        "linear-gradient(40deg,#0B1420,#16273B 55%,#A9832F 140%)",
+        "linear-gradient(260deg,#0B1420,#16273B 55%,#A9832F 140%)"
+      ]
+    },
+    "stock": "in-stock"
+  },
+  {
+    "id": "db-001",
+    "name": "Double Breasted Charcoal Suit",
+    "category": "double-breasted",
+    "tags": [
+      "business",
+      "classic-fit"
+    ],
+    "fabric": "Super 120s wool suiting",
+    "colors": [
+      "Charcoal",
+      "Navy",
+      "Black"
+    ],
+    "sizes": [
+      "38",
+      "40",
+      "42",
+      "44",
+      "46",
+      "48"
+    ],
+    "weight": "1.6kg",
+    "description": "A six-button double breasted jacket with peak lapel \u2014 commanding and formal, cut with a structured chest and a clean drape through the waist.",
+    "swatch": "linear-gradient(160deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+    "gallery": [
+      "linear-gradient(160deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+      "linear-gradient(40deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+      "linear-gradient(260deg,#10151C,#2B2E33 55%,#A9832F 140%)"
+    ],
+    "colorGalleries": {
+      "Charcoal": [
+        "linear-gradient(160deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+        "linear-gradient(40deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+        "linear-gradient(260deg,#10151C,#2B2E33 55%,#A9832F 140%)"
+      ],
+      "Navy": [
+        "linear-gradient(160deg,#0B1420,#16273B 55%,#A9832F 140%)",
+        "linear-gradient(40deg,#0B1420,#16273B 55%,#A9832F 140%)",
+        "linear-gradient(260deg,#0B1420,#16273B 55%,#A9832F 140%)"
+      ],
+      "Black": [
+        "linear-gradient(160deg,#0B1420,#10151C 50%,#A9832F 150%)",
+        "linear-gradient(40deg,#0B1420,#10151C 50%,#A9832F 150%)",
+        "linear-gradient(260deg,#0B1420,#10151C 50%,#A9832F 150%)"
+      ]
+    },
+    "stock": "in-stock"
+  },
+  {
+    "id": "db-002",
+    "name": "Navy Double Breasted Suit",
+    "category": "double-breasted",
+    "tags": [
+      "new-arrivals"
+    ],
+    "fabric": "Wool-blend suiting",
+    "colors": [
+      "Navy",
+      "Black"
+    ],
+    "sizes": [
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "weight": "1.6kg",
+    "description": "A sharply tailored navy double breasted suit with a wide peak lapel, built for boardroom presence and formal events.",
+    "swatch": "linear-gradient(160deg,#0A121C,#131F2E 60%,#28405A 150%)",
+    "gallery": [
+      "linear-gradient(160deg,#0A121C,#131F2E 60%,#28405A 150%)",
+      "linear-gradient(40deg,#0A121C,#131F2E 60%,#28405A 150%)",
+      "linear-gradient(260deg,#0A121C,#131F2E 60%,#28405A 150%)"
+    ],
+    "colorGalleries": {
+      "Navy": [
+        "linear-gradient(160deg,#0A121C,#131F2E 60%,#28405A 150%)",
+        "linear-gradient(40deg,#0A121C,#131F2E 60%,#28405A 150%)",
+        "linear-gradient(260deg,#0A121C,#131F2E 60%,#28405A 150%)"
+      ],
+      "Black": [
+        "linear-gradient(160deg,#0B1420,#10151C 50%,#A9832F 150%)",
+        "linear-gradient(40deg,#0B1420,#10151C 50%,#A9832F 150%)",
+        "linear-gradient(260deg,#0B1420,#10151C 50%,#A9832F 150%)"
+      ]
+    },
+    "stock": "in-stock"
+  },
+  {
+    "id": "tx-001",
+    "name": "Classic Black Tuxedo",
+    "category": "tuxedo",
+    "tags": [
+      "classic-fit",
+      "luxury"
+    ],
+    "fabric": "Wool-mohair blend with satin lapel facing",
+    "colors": [
+      "Black",
+      "Midnight Blue"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46",
+      "48"
+    ],
+    "weight": "1.7kg",
+    "description": "A satin-faced peak lapel tuxedo in fine wool-mohair cloth, finished with a satin trouser stripe \u2014 built for galas, receptions and formal evening events.",
+    "swatch": "linear-gradient(160deg,#0B1420,#10151C 50%,#A9832F 150%)",
+    "gallery": [
+      "linear-gradient(160deg,#0B1420,#10151C 50%,#A9832F 150%)",
+      "linear-gradient(40deg,#0B1420,#10151C 50%,#A9832F 150%)",
+      "linear-gradient(260deg,#0B1420,#10151C 50%,#A9832F 150%)"
+    ],
+    "colorGalleries": {
+      "Black": [
+        "linear-gradient(160deg,#0B1420,#10151C 50%,#A9832F 150%)",
+        "linear-gradient(40deg,#0B1420,#10151C 50%,#A9832F 150%)",
+        "linear-gradient(260deg,#0B1420,#10151C 50%,#A9832F 150%)"
+      ],
+      "Midnight Blue": [
+        "linear-gradient(160deg,#0A121C,#131F2E 60%,#28405A 150%)",
+        "linear-gradient(40deg,#0A121C,#131F2E 60%,#28405A 150%)",
+        "linear-gradient(260deg,#0A121C,#131F2E 60%,#28405A 150%)"
+      ]
+    },
+    "stock": "in-stock"
+  },
+  {
+    "id": "tx-002",
+    "name": "Midnight Blue Tuxedo",
+    "category": "tuxedo",
+    "tags": [
+      "luxury",
+      "new-arrivals"
+    ],
+    "fabric": "Wool suiting with satin shawl collar",
+    "colors": [
+      "Midnight Blue",
+      "Black"
+    ],
+    "sizes": [
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "weight": "1.7kg",
+    "description": "A shawl-collar tuxedo in deep midnight blue \u2014 a refined alternative to classic black, photographs beautifully under evening light.",
+    "swatch": "linear-gradient(160deg,#0A121C,#131F2E 60%,#28405A 150%)",
+    "gallery": [
+      "linear-gradient(160deg,#0A121C,#131F2E 60%,#28405A 150%)",
+      "linear-gradient(40deg,#0A121C,#131F2E 60%,#28405A 150%)",
+      "linear-gradient(260deg,#0A121C,#131F2E 60%,#28405A 150%)"
+    ],
+    "colorGalleries": {
+      "Midnight Blue": [
+        "linear-gradient(160deg,#0A121C,#131F2E 60%,#28405A 150%)",
+        "linear-gradient(40deg,#0A121C,#131F2E 60%,#28405A 150%)",
+        "linear-gradient(260deg,#0A121C,#131F2E 60%,#28405A 150%)"
+      ],
+      "Black": [
+        "linear-gradient(160deg,#0B1420,#10151C 50%,#A9832F 150%)",
+        "linear-gradient(40deg,#0B1420,#10151C 50%,#A9832F 150%)",
+        "linear-gradient(260deg,#0B1420,#10151C 50%,#A9832F 150%)"
+      ]
+    },
+    "stock": "in-stock"
+  },
+  {
+    "id": "bs-001",
+    "name": "Executive Business Suit \u2014 Navy Pinstripe",
+    "category": "business",
+    "tags": [
+      "business",
+      "regular-fit"
+    ],
+    "fabric": "Wool-blend pinstripe suiting",
+    "colors": [
+      "Navy",
+      "Charcoal"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46",
+      "48"
+    ],
+    "weight": "1.5kg",
+    "description": "A subtle pinstripe on navy wool-blend cloth, built for daily boardroom wear \u2014 sharp enough for client meetings, comfortable enough for a full day on the floor.",
+    "swatch": "linear-gradient(160deg,#0B1420,#16273B 55%,#A9832F 140%)",
+    "gallery": [
+      "linear-gradient(160deg,#0B1420,#16273B 55%,#A9832F 140%)",
+      "linear-gradient(40deg,#0B1420,#16273B 55%,#A9832F 140%)",
+      "linear-gradient(260deg,#0B1420,#16273B 55%,#A9832F 140%)"
+    ],
+    "colorGalleries": {
+      "Navy": [
+        "linear-gradient(160deg,#0B1420,#16273B 55%,#A9832F 140%)",
+        "linear-gradient(40deg,#0B1420,#16273B 55%,#A9832F 140%)",
+        "linear-gradient(260deg,#0B1420,#16273B 55%,#A9832F 140%)"
+      ],
+      "Charcoal": [
+        "linear-gradient(160deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+        "linear-gradient(40deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+        "linear-gradient(260deg,#10151C,#2B2E33 55%,#A9832F 140%)"
+      ]
+    },
+    "stock": "in-stock"
+  },
+  {
+    "id": "bs-002",
+    "name": "Executive Business Suit \u2014 Grey Check",
+    "category": "business",
+    "tags": [
+      "business",
+      "classic-fit"
+    ],
+    "fabric": "Wool-blend windowpane check",
+    "colors": [
+      "Grey",
+      "Charcoal"
+    ],
+    "sizes": [
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "weight": "1.5kg",
+    "description": "A fine windowpane check on grey wool-blend cloth, giving a business suit quiet texture without losing its formality.",
+    "swatch": "linear-gradient(160deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+    "gallery": [
+      "linear-gradient(160deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+      "linear-gradient(40deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+      "linear-gradient(260deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)"
+    ],
+    "colorGalleries": {
+      "Grey": [
+        "linear-gradient(160deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+        "linear-gradient(40deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+        "linear-gradient(260deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)"
+      ],
+      "Charcoal": [
+        "linear-gradient(160deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+        "linear-gradient(40deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+        "linear-gradient(260deg,#10151C,#2B2E33 55%,#A9832F 140%)"
+      ]
+    },
+    "stock": "in-stock"
+  },
+  {
+    "id": "em-001",
+    "name": "Embroidered Groom Sherwani Suit",
+    "category": "embroidered",
+    "tags": [
+      "luxury",
+      "classic-fit"
+    ],
+    "fabric": "Jacquard suiting with hand embroidery",
+    "colors": [
+      "Navy",
+      "Burgundy",
+      "Black"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "weight": "2.1kg",
+    "description": "Hand embroidery along the collar, cuffs and front placket on a structured jacquard base \u2014 built for wedding and formal occasion orders where detail matters.",
+    "swatch": "linear-gradient(160deg,#0E1826,#A9832F 55%,#F5F3EC 150%)",
+    "gallery": [
+      "linear-gradient(160deg,#0E1826,#A9832F 55%,#F5F3EC 150%)",
+      "linear-gradient(40deg,#0E1826,#A9832F 55%,#F5F3EC 150%)",
+      "linear-gradient(260deg,#0E1826,#A9832F 55%,#F5F3EC 150%)"
+    ],
+    "colorGalleries": {
+      "Navy": [
+        "linear-gradient(160deg,#0A121C,#131F2E 60%,#28405A 150%)",
+        "linear-gradient(40deg,#0A121C,#131F2E 60%,#28405A 150%)",
+        "linear-gradient(260deg,#0A121C,#131F2E 60%,#28405A 150%)"
+      ],
+      "Burgundy": [
+        "linear-gradient(160deg,#12202E,#5A2230 55%,#C7A55B 140%)",
+        "linear-gradient(40deg,#12202E,#5A2230 55%,#C7A55B 140%)",
+        "linear-gradient(260deg,#12202E,#5A2230 55%,#C7A55B 140%)"
+      ],
+      "Black": [
+        "linear-gradient(160deg,#0B1420,#10151C 50%,#A9832F 150%)",
+        "linear-gradient(40deg,#0B1420,#10151C 50%,#A9832F 150%)",
+        "linear-gradient(260deg,#0B1420,#10151C 50%,#A9832F 150%)"
+      ]
+    },
+    "stock": "in-stock"
+  },
+  {
+    "id": "em-002",
+    "name": "Embroidered Waistcoat Three-Piece Suit",
+    "category": "embroidered",
+    "tags": [
+      "luxury",
+      "new-arrivals"
+    ],
+    "fabric": "Wool-blend suiting with embroidered waistcoat panel",
+    "colors": [
+      "Charcoal",
+      "Navy"
+    ],
+    "sizes": [
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "weight": "2.0kg",
+    "description": "A restrained jacket and trouser in solid wool-blend cloth, paired with a richly embroidered waistcoat panel for a statement without overstatement.",
+    "swatch": "linear-gradient(160deg,#0E1826,#A9832F 55%,#F5F3EC 150%)",
+    "gallery": [
+      "linear-gradient(160deg,#0E1826,#A9832F 55%,#F5F3EC 150%)",
+      "linear-gradient(40deg,#0E1826,#A9832F 55%,#F5F3EC 150%)",
+      "linear-gradient(260deg,#0E1826,#A9832F 55%,#F5F3EC 150%)"
+    ],
+    "colorGalleries": {
+      "Charcoal": [
+        "linear-gradient(160deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+        "linear-gradient(40deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+        "linear-gradient(260deg,#10151C,#2B2E33 55%,#A9832F 140%)"
+      ],
+      "Navy": [
+        "linear-gradient(160deg,#0B1420,#16273B 55%,#A9832F 140%)",
+        "linear-gradient(40deg,#0B1420,#16273B 55%,#A9832F 140%)",
+        "linear-gradient(260deg,#0B1420,#16273B 55%,#A9832F 140%)"
+      ]
+    },
+    "stock": "in-stock"
+  },
+  {
+    "id": "sw-001",
+    "name": "Stone Work Groom Suit",
+    "category": "stone-work",
+    "tags": [
+      "luxury",
+      "classic-fit"
+    ],
+    "fabric": "Jacquard suiting with hand-set stonework",
+    "colors": [
+      "Black",
+      "Burgundy",
+      "Bottle Green"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "weight": "2.2kg",
+    "description": "Hand-set stonework across the collar and cuffs on a structured formal base \u2014 a full statement piece for grooms and headline wedding events.",
+    "swatch": "linear-gradient(160deg,#0A121C,#1F4A38 55%,#B9A67C 150%)",
+    "gallery": [
+      "linear-gradient(160deg,#0A121C,#1F4A38 55%,#B9A67C 150%)",
+      "linear-gradient(40deg,#0A121C,#1F4A38 55%,#B9A67C 150%)",
+      "linear-gradient(260deg,#0A121C,#1F4A38 55%,#B9A67C 150%)"
+    ],
+    "colorGalleries": {
+      "Black": [
+        "linear-gradient(160deg,#0B1420,#10151C 50%,#A9832F 150%)",
+        "linear-gradient(40deg,#0B1420,#10151C 50%,#A9832F 150%)",
+        "linear-gradient(260deg,#0B1420,#10151C 50%,#A9832F 150%)"
+      ],
+      "Burgundy": [
+        "linear-gradient(160deg,#12202E,#5A2230 55%,#C7A55B 140%)",
+        "linear-gradient(40deg,#12202E,#5A2230 55%,#C7A55B 140%)",
+        "linear-gradient(260deg,#12202E,#5A2230 55%,#C7A55B 140%)"
+      ],
+      "Bottle Green": [
+        "linear-gradient(160deg,#0A121C,#1F4A38 55%,#B9A67C 150%)",
+        "linear-gradient(40deg,#0A121C,#1F4A38 55%,#B9A67C 150%)",
+        "linear-gradient(260deg,#0A121C,#1F4A38 55%,#B9A67C 150%)"
+      ]
+    },
+    "stock": "low-stock"
+  }
+]

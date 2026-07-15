@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Crestline Suiting — Website
 
 Static site (plain HTML/CSS/JS, no build step, no backend). Deploys as-is to Vercel or GitHub Pages.
@@ -857,3 +858,6 @@ direct product link, and opens WhatsApp with it prefilled. Reads the
 current wishlist state fresh at the moment it's clicked rather than
 relying on whatever was last rendered, so it can't go stale between
 renders.
+=======
+# crestline-suiting
+>>>>>>> 511f048363d37dbe0bbfdaa36f74dbf7385b9ff0

@@ -1,0 +1,60 @@
+[
+    {
+        "slug": "inside-a-bulk-production-run",
+        "title": "Inside a Bulk Production Run",
+        "category": "Behind the Seams",
+        "date": "2026-06-02",
+        "excerpt": "From confirmed sample to a container ready for export \u2014 a look at exactly what happens between your deposit and your delivery.",
+        "swatch": "linear-gradient(160deg,#0E1826,#16273B 55%,#A9832F 140%)",
+        "content": [
+            "Every bulk order begins the same way \u2014 with a confirmed sample, checked against your fabric, color, and sizing requirements before full production starts. Nothing goes to the cutting floor until that sample is approved.",
+            "The first stage is pattern grading and fabric cutting \u2014 each size in your order is cut from marked patterns to keep sizing consistent across every piece, whether it's fifty units or five hundred.",
+            "Next comes construction: canvassing, pressing, and assembly, piece by piece, with quality checks at each stage rather than only at the end. This is where a factory either holds a consistent standard or doesn't \u2014 we check constantly.",
+            "The final days are finishing and packing: pressing, labeling (including private label branding if that's part of your order), and preparing documentation for export. Then it ships \u2014 by courier for smaller runs, or by air/sea freight for larger volumes, under whichever Incoterm you've chosen."
+        ]
+    },
+    {
+        "slug": "how-to-care-for-your-suit",
+        "title": "How to Care for Your Suit",
+        "category": "Care Guide",
+        "date": "2026-05-18",
+        "excerpt": "Dry clean sparingly, hang it right, and a well-made wool suit will outlast almost anything else in a wardrobe. Here's exactly how.",
+        "swatch": "linear-gradient(160deg,#0B1420,#16232F 130%)",
+        "content": [
+            "A well-made wool suit is built to last years, not seasons \u2014 but only if it's cared for properly. The single most important rule: don't dry clean it after every wear. Frequent dry cleaning breaks down wool fibers over time.",
+            "Instead, air it out after each wear \u2014 hang it on a proper shaped hanger away from direct heat, and let the fabric rest and release wrinkles naturally for a day before it goes back in the closet.",
+            "Spot clean small marks with a damp cloth rather than reaching for the dry cleaner every time. Save professional cleaning for a genuinely soiled garment, or every 8-10 wears for a suit in regular rotation.",
+            "For storage, use a wide, shaped hanger \u2014 never a wire hanger, which distorts the shoulder line \u2014 and keep suits spaced out in the closet so the fabric can breathe. A breathable garment bag protects against dust without trapping moisture.",
+            "For embroidered or stone-work pieces, always dry clean rather than spot clean, and mention the embellishment to your cleaner so they can handle it appropriately."
+        ]
+    },
+    {
+        "slug": "understanding-our-fabrics",
+        "title": "Understanding Our Fabrics: Wool Suiting vs. Wool-Mohair",
+        "category": "Fabric Spotlight",
+        "date": "2026-04-30",
+        "excerpt": "Two of our most-used materials, and why we reach for one over the other depending on what a piece needs to do.",
+        "swatch": "linear-gradient(160deg,#131F2E,#A9832F 170%)",
+        "content": [
+            "Fabric choice isn't just about how a suit looks \u2014 it determines how it drapes, how long it lasts, and how it performs across climates. Two of our most-used materials couldn't be more different in character.",
+            "Super 120s/130s wool suiting has a fine, smooth weave and a soft handfeel, which is why it's our first choice for business suits and everyday formal wear \u2014 it holds a crease well and breathes better than most people expect from wool.",
+            "Wool-mohair blend has a subtle sheen that catches evening light beautifully, which is why it's the standard for tuxedos and formal eveningwear. It's a slightly heavier cloth, built to hold a sharp lapel roll rather than for all-day comfort.",
+            "For warmer climates or lighter builds, we also work in cotton-wool and linen-cotton blends \u2014 more breathable, with a more relaxed drape, well suited to regions where a full wool suit runs too warm for daily wear.",
+            "Whatever the base cloth, jacquard suiting is what we reach for on embroidered and stone-work pieces \u2014 its woven texture gives embellishment something to anchor to, rather than sitting flat on a plain weave."
+        ]
+    },
+    {
+        "slug": "sialkot-a-legacy-of-craftsmanship",
+        "title": "Sialkot: A Legacy of Craftsmanship",
+        "category": "Heritage",
+        "date": "2026-04-05",
+        "excerpt": "From sporting goods to surgical instruments to menswear \u2014 why one Pakistani city has quietly manufactured for the world for over a century.",
+        "swatch": "linear-gradient(160deg,#0A121C,#28405A 160%)",
+        "content": [
+            "Sialkot's manufacturing reputation goes back further than most people realize \u2014 the city has exported sporting goods, surgical instruments, and leather goods to global markets for well over a century, building a manufacturing culture built on precision and consistency.",
+            "That same discipline runs through Sialkot's textile and garment industry. Generations of skilled tailors and pattern makers have built a workforce that understands construction at a level that's hard to find elsewhere at the same cost.",
+            "For decades, that expertise served predominantly local and regional markets. Crestline Suiting exists because we believe that same craftsmanship deserves a global stage in menswear \u2014 cut to international sizing standards, finished to export quality, and priced to make sense for wholesalers and brands abroad.",
+            "Today, we combine that inherited skill with modern manufacturing standards \u2014 consistent grading across sizes, quality control at every stage, and export documentation handled properly \u2014 so a buyer in London or Los Angeles gets the same suit, order after order, that a buyer in Lahore would."
+        ]
+    }
+]

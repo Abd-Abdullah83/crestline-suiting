@@ -2,13 +2,14 @@
    CUSTOM BUILDER WIZARD
    Six steps held in one page: type -> fabric -> color -> sizing -> details
    -> review. State lives in memory; the final step builds a formatted
-   WhatsApp message covering every selection plus the 70% deposit terms.
+   WhatsApp message covering every selection plus the 50% deposit terms.
    ========================================================================== */
 
 (function () {
   'use strict';
 
   const WHATSAPP_NUMBER = '923286712746';
+  const BUSINESS_EMAIL = 'abd.mhr.83@gmail.com';
   const TOTAL_STEPS = 6;
 
   const TYPE_OPTIONS = [
@@ -49,6 +50,10 @@
 
   function waLink(message) {
     return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+  }
+
+  function mailtoLink(subject, message) {
+    return `mailto:${BUSINESS_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`;
   }
 
   // ---- Stepper UI ----
@@ -257,8 +262,12 @@
       `Address: ${state.details.address}`,
       `City: ${state.details.city}`,
       ``,
-      `I understand this requires a deposit to begin production, with the balance due before delivery, and that deposits are non-refundable once production starts.`
+      `I understand this requires a 50% deposit to begin production, with the remaining 50% due before delivery, and that deposits are non-refundable once production starts.`
     ].filter(Boolean).join('\n');
+  }
+
+  function buildEmailSubject() {
+    return `Custom Order Request — ${state.type || 'Crestline Suiting'}`;
   }
 
   function initNav() {
@@ -293,6 +302,14 @@
     }
   }
 
+  function initEmailFallback() {
+    const link = document.querySelector('[data-email-fallback]');
+    if (!link) return;
+    link.addEventListener('click', () => {
+      link.href = mailtoLink(buildEmailSubject(), buildOrderMessage());
+    });
+  }
+
   function init() {
     if (!document.querySelector('[data-builder-root]')) return;
     renderTypeOptions();
@@ -302,6 +319,7 @@
     initSizingToggle();
     initDetailsForm();
     initNav();
+    initEmailFallback();
     prefillFromQuery();
     showStep();
   }

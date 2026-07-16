@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Crestline Suiting — Website
 
 Static site (plain HTML/CSS/JS, no build step, no backend). Deploys as-is to Vercel or GitHub Pages.
@@ -290,6 +289,34 @@ range, delivery times, and payment method — all defined in the system
 prompt inside `api/chat.js`. Update that file's `SYSTEM_PROMPT` whenever
 your policies change; the catalog itself stays in sync automatically since
 it's read from `products.json` on every request.
+
+## Setting up Analytics (Google Analytics 4)
+
+Every page loads `js/analytics.js` in `<head>`, but it does nothing until
+you give it a real GA4 Measurement ID — right now it's a safe no-op (no
+requests, no console errors).
+
+**1. Create a GA4 property** — go to https://analytics.google.com, create
+a property for this site, and copy the Measurement ID it gives you (looks
+like `G-XXXXXXXXXX`).
+
+**2. Paste it into one file** — open `js/analytics.js` and replace the
+placeholder:
+```js
+const GA_MEASUREMENT_ID = 'G-XXXXXXXXXX'; // <-- your real ID here
+```
+That's the only change needed. Every page picks it up automatically since
+they all load this same file.
+
+**3. What it tracks** — standard pageviews on every page, plus three
+custom events so the GA4 dashboard shows real inquiries, not just traffic:
+- `generate_lead` (method: `whatsapp`) — any click on a `wa.me` link
+- `generate_lead` (method: `email`) — any click on a `mailto:` link
+- `open_assistant` — opening the AI chat widget
+
+These show up under GA4's Events report, and can be marked as Conversions
+in the GA4 dashboard (Admin → Events → toggle "Mark as conversion") so you
+get a clean "how many people actually tried to contact me" number.
 
 ## Phase 10a — Tactility & motion foundation
 
@@ -858,6 +885,3 @@ direct product link, and opens WhatsApp with it prefilled. Reads the
 current wishlist state fresh at the moment it's clicked rather than
 relying on whatever was last rendered, so it can't go stale between
 renders.
-=======
-# crestline-suiting
->>>>>>> 511f048363d37dbe0bbfdaa36f74dbf7385b9ff0

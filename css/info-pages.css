@@ -67,8 +67,9 @@
 .process-step p { color: var(--text-muted); max-width: 56ch; }
 
 /* ---- Policy highlight cards ---- */
-.policy-highlights { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--sp-5); margin-block: var(--sp-8); }
-@media (max-width: 760px) { .policy-highlights { grid-template-columns: 1fr; } }
+.policy-highlights { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--sp-5); margin-block: var(--sp-8); }
+@media (max-width: 900px) { .policy-highlights { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .policy-highlights { grid-template-columns: 1fr; } }
 .policy-highlight {
   background: var(--c-void);
   color: var(--c-ivory);

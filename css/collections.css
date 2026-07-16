@@ -51,6 +51,24 @@
 .filter-chip:hover { border-color: var(--c-charcoal); color: var(--c-charcoal); }
 .filter-chip.is-active { background: var(--c-void); border-color: var(--c-void); color: var(--c-ivory); }
 
+@media (max-width: 760px) {
+  /* One scrollable line instead of wrapping into a tall stack of rows —
+     bleeds to the screen edge so the strip can be swiped like a carousel. */
+  .filter-chips {
+    flex: 1 1 100%;
+    min-width: 0;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    margin-inline: calc(var(--container-pad) * -1);
+    padding-inline: var(--container-pad);
+    padding-bottom: var(--sp-1);
+  }
+  .filter-chips::-webkit-scrollbar { display: none; }
+  .filter-chip { flex-shrink: 0; }
+}
+
 .sort-select {
   padding: 0.5rem 1rem;
   border: 1px solid var(--c-line);

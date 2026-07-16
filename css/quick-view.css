@@ -93,7 +93,7 @@
 .qv-size-btn.is-active { background: var(--c-void); border-color: var(--c-void); color: var(--c-ivory); }
 
 .qv-actions { display: flex; gap: var(--sp-3); margin-top: var(--sp-6); flex-wrap: wrap; }
-.qv-actions .btn { flex: 1; min-width: 160px; }
+.qv-actions .btn { flex: 1; min-width: 140px; white-space: normal; text-align: center; line-height: 1.3; }
 
 .qv-wishlist-btn {
   width: 48px; height: 48px;

@@ -735,5 +735,365 @@
       ]
     },
     "stock": "low-stock"
+  },
+  {
+    "id": "sw-002",
+    "name": "Stone Work Waistcoat Suit",
+    "category": "stone-work",
+    "tags": [
+      "luxury",
+      "new-arrivals"
+    ],
+    "fabric": "Jacquard suiting with hand-set stonework panel",
+    "colors": [
+      "Navy",
+      "Burgundy"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "weight": "2.1kg",
+    "description": "A tailored jacket and trouser in solid cloth, paired with a stonework waistcoat panel for a statement piece that reads formal rather than costume.",
+    "swatch": "linear-gradient(160deg,#0A121C,#1F4A38 55%,#B9A67C 150%)",
+    "gallery": [
+      "linear-gradient(160deg,#0A121C,#1F4A38 55%,#B9A67C 150%)",
+      "linear-gradient(40deg,#0A121C,#1F4A38 55%,#B9A67C 150%)",
+      "linear-gradient(260deg,#0A121C,#1F4A38 55%,#B9A67C 150%)"
+    ],
+    "colorGalleries": {
+      "Navy": [
+        "linear-gradient(160deg,#0A121C,#131F2E 60%,#28405A 150%)",
+        "linear-gradient(40deg,#0A121C,#131F2E 60%,#28405A 150%)",
+        "linear-gradient(260deg,#0A121C,#131F2E 60%,#28405A 150%)"
+      ],
+      "Burgundy": [
+        "linear-gradient(160deg,#12202E,#5A2230 55%,#C7A55B 140%)",
+        "linear-gradient(40deg,#12202E,#5A2230 55%,#C7A55B 140%)",
+        "linear-gradient(260deg,#12202E,#5A2230 55%,#C7A55B 140%)"
+      ]
+    },
+    "stock": "in-stock"
+  },
+  {
+    "id": "slf-001",
+    "name": "Slim-Fit Charcoal Two-Piece",
+    "category": "slim-fit",
+    "tags": [
+      "two-piece",
+      "business"
+    ],
+    "fabric": "Super 120s wool-blend suiting",
+    "colors": [
+      "Charcoal",
+      "Navy",
+      "Black"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "weight": "1.3kg",
+    "description": "A narrow shoulder line and tapered leg through the body \u2014 cut close without restricting movement, for a modern silhouette.",
+    "swatch": "linear-gradient(160deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+    "gallery": [
+      "linear-gradient(160deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+      "linear-gradient(40deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+      "linear-gradient(260deg,#10151C,#2B2E33 55%,#A9832F 140%)"
+    ],
+    "colorGalleries": {
+      "Charcoal": [
+        "linear-gradient(160deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+        "linear-gradient(40deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+        "linear-gradient(260deg,#10151C,#2B2E33 55%,#A9832F 140%)"
+      ],
+      "Navy": [
+        "linear-gradient(160deg,#0B1420,#16273B 55%,#A9832F 140%)",
+        "linear-gradient(40deg,#0B1420,#16273B 55%,#A9832F 140%)",
+        "linear-gradient(260deg,#0B1420,#16273B 55%,#A9832F 140%)"
+      ],
+      "Black": [
+        "linear-gradient(160deg,#0B1420,#10151C 50%,#A9832F 150%)",
+        "linear-gradient(40deg,#0B1420,#10151C 50%,#A9832F 150%)",
+        "linear-gradient(260deg,#0B1420,#10151C 50%,#A9832F 150%)"
+      ]
+    },
+    "stock": "in-stock"
+  },
+  {
+    "id": "slf-002",
+    "name": "Slim-Fit Navy Single Breasted",
+    "category": "slim-fit",
+    "tags": [
+      "single-breasted",
+      "new-arrivals"
+    ],
+    "fabric": "Wool-blend twill",
+    "colors": [
+      "Navy",
+      "Grey"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
+    "weight": "1.2kg",
+    "description": "A close-cut single breasted jacket with a natural shoulder \u2014 built for a lean, contemporary line without sacrificing ease of movement.",
+    "swatch": "linear-gradient(160deg,#0B1420,#16273B 55%,#A9832F 140%)",
+    "gallery": [
+      "linear-gradient(160deg,#0B1420,#16273B 55%,#A9832F 140%)",
+      "linear-gradient(40deg,#0B1420,#16273B 55%,#A9832F 140%)",
+      "linear-gradient(260deg,#0B1420,#16273B 55%,#A9832F 140%)"
+    ],
+    "colorGalleries": {
+      "Navy": [
+        "linear-gradient(160deg,#0B1420,#16273B 55%,#A9832F 140%)",
+        "linear-gradient(40deg,#0B1420,#16273B 55%,#A9832F 140%)",
+        "linear-gradient(260deg,#0B1420,#16273B 55%,#A9832F 140%)"
+      ],
+      "Grey": [
+        "linear-gradient(160deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+        "linear-gradient(40deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+        "linear-gradient(260deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)"
+      ]
+    },
+    "stock": "in-stock"
+  },
+  {
+    "id": "rgf-001",
+    "name": "Regular-Fit Tan Two-Piece",
+    "category": "regular-fit",
+    "tags": [
+      "two-piece"
+    ],
+    "fabric": "Linen-cotton blend",
+    "colors": [
+      "Tan",
+      "Beige"
+    ],
+    "sizes": [
+      "38",
+      "40",
+      "42",
+      "44",
+      "46",
+      "48"
+    ],
+    "weight": "1.2kg",
+    "description": "A relaxed, classic cut through the chest and waist with room to move \u2014 our most comfortable everyday fit, suited to warm-climate markets.",
+    "swatch": "linear-gradient(160deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+    "gallery": [
+      "linear-gradient(160deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+      "linear-gradient(40deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+      "linear-gradient(260deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)"
+    ],
+    "colorGalleries": {
+      "Tan": [
+        "linear-gradient(160deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+        "linear-gradient(40deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+        "linear-gradient(260deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)"
+      ],
+      "Beige": [
+        "linear-gradient(160deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+        "linear-gradient(40deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+        "linear-gradient(260deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)"
+      ]
+    },
+    "stock": "in-stock"
+  },
+  {
+    "id": "rgf-002",
+    "name": "Regular-Fit Grey Business Suit",
+    "category": "regular-fit",
+    "tags": [
+      "business"
+    ],
+    "fabric": "Wool-blend suiting",
+    "colors": [
+      "Grey",
+      "Charcoal"
+    ],
+    "sizes": [
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "weight": "1.4kg",
+    "description": "An easy, traditional cut built for long days at the desk and back-to-back meetings \u2014 comfortable first, sharp second.",
+    "swatch": "linear-gradient(160deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+    "gallery": [
+      "linear-gradient(160deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+      "linear-gradient(40deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+      "linear-gradient(260deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)"
+    ],
+    "colorGalleries": {
+      "Grey": [
+        "linear-gradient(160deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+        "linear-gradient(40deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)",
+        "linear-gradient(260deg,#131F2E,#B9A67C 60%,#F5F3EC 150%)"
+      ],
+      "Charcoal": [
+        "linear-gradient(160deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+        "linear-gradient(40deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+        "linear-gradient(260deg,#10151C,#2B2E33 55%,#A9832F 140%)"
+      ]
+    },
+    "stock": "in-stock"
+  },
+  {
+    "id": "clf-001",
+    "name": "Classic-Fit Navy Three-Piece",
+    "category": "classic-fit",
+    "tags": [
+      "three-piece",
+      "business"
+    ],
+    "fabric": "Super 130s wool suiting",
+    "colors": [
+      "Navy",
+      "Charcoal"
+    ],
+    "sizes": [
+      "38",
+      "40",
+      "42",
+      "44",
+      "46",
+      "48"
+    ],
+    "weight": "1.8kg",
+    "description": "A timeless, generously cut silhouette that never chases trends \u2014 full through the chest, straight through the leg, built to last seasons.",
+    "swatch": "linear-gradient(160deg,#0A121C,#131F2E 60%,#28405A 150%)",
+    "gallery": [
+      "linear-gradient(160deg,#0A121C,#131F2E 60%,#28405A 150%)",
+      "linear-gradient(40deg,#0A121C,#131F2E 60%,#28405A 150%)",
+      "linear-gradient(260deg,#0A121C,#131F2E 60%,#28405A 150%)"
+    ],
+    "colorGalleries": {
+      "Navy": [
+        "linear-gradient(160deg,#0A121C,#131F2E 60%,#28405A 150%)",
+        "linear-gradient(40deg,#0A121C,#131F2E 60%,#28405A 150%)",
+        "linear-gradient(260deg,#0A121C,#131F2E 60%,#28405A 150%)"
+      ],
+      "Charcoal": [
+        "linear-gradient(160deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+        "linear-gradient(40deg,#10151C,#2B2E33 55%,#A9832F 140%)",
+        "linear-gradient(260deg,#10151C,#2B2E33 55%,#A9832F 140%)"
+      ]
+    },
+    "stock": "in-stock"
+  },
+  {
+    "id": "clf-002",
+    "name": "Classic-Fit Black Double Breasted",
+    "category": "classic-fit",
+    "tags": [
+      "double-breasted"
+    ],
+    "fabric": "Wool-blend suiting",
+    "colors": [
+      "Black",
+      "Navy"
+    ],
+    "sizes": [
+      "40",
+      "42",
+      "44",
+      "46",
+      "48",
+      "50"
+    ],
+    "weight": "1.6kg",
+    "description": "A traditional, fuller-cut double breasted silhouette with a structured chest \u2014 commanding presence without a close, modern taper.",
+    "swatch": "linear-gradient(160deg,#0B1420,#10151C 50%,#A9832F 150%)",
+    "gallery": [
+      "linear-gradient(160deg,#0B1420,#10151C 50%,#A9832F 150%)",
+      "linear-gradient(40deg,#0B1420,#10151C 50%,#A9832F 150%)",
+      "linear-gradient(260deg,#0B1420,#10151C 50%,#A9832F 150%)"
+    ],
+    "colorGalleries": {
+      "Black": [
+        "linear-gradient(160deg,#0B1420,#10151C 50%,#A9832F 150%)",
+        "linear-gradient(40deg,#0B1420,#10151C 50%,#A9832F 150%)",
+        "linear-gradient(260deg,#0B1420,#10151C 50%,#A9832F 150%)"
+      ],
+      "Navy": [
+        "linear-gradient(160deg,#0A121C,#131F2E 60%,#28405A 150%)",
+        "linear-gradient(40deg,#0A121C,#131F2E 60%,#28405A 150%)",
+        "linear-gradient(260deg,#0A121C,#131F2E 60%,#28405A 150%)"
+      ]
+    },
+    "stock": "in-stock"
+  },
+  {
+    "id": "cus-001",
+    "name": "Fully Customized Build",
+    "category": "customized",
+    "tags": [
+      "luxury"
+    ],
+    "fabric": "Your choice of fabric, from our full range",
+    "colors": [
+      "Navy",
+      "Charcoal",
+      "Black",
+      "Grey",
+      "Burgundy",
+      "Tan"
+    ],
+    "sizes": [
+      "Custom Measurements"
+    ],
+    "weight": "Varies",
+    "description": "Start from a blank slate \u2014 choose your own fabric, color, embroidery or stonework detailing, and exact measurements. Built entirely to your specification, for a single piece or a full bulk order.",
+    "swatch": "linear-gradient(160deg,#131F2E,#C7A55B 55%,#F5F3EC 150%)",
+    "gallery": [
+      "linear-gradient(160deg,#131F2E,#C7A55B 55%,#F5F3EC 150%)",
+      "linear-gradient(40deg,#131F2E,#C7A55B 55%,#F5F3EC 150%)",
+      "linear-gradient(260deg,#131F2E,#C7A55B 55%,#F5F3EC 150%)"
+    ],
+    "colorGalleries": {},
+    "stock": "made-to-order"
+  },
+  {
+    "id": "cus-002",
+    "name": "Private Label / Bulk Custom Build",
+    "category": "customized",
+    "tags": [
+      "luxury",
+      "business"
+    ],
+    "fabric": "Your choice of fabric, from our full range",
+    "colors": [
+      "Navy",
+      "Charcoal",
+      "Black",
+      "Grey",
+      "Burgundy",
+      "Tan"
+    ],
+    "sizes": [
+      "Custom Measurements"
+    ],
+    "weight": "Varies",
+    "description": "Built for retailers and brands \u2014 your own label, your own branding and packaging, produced at bulk volume with sample approval before full production.",
+    "swatch": "linear-gradient(340deg,#131F2E,#C7A55B 55%,#F5F3EC 150%)",
+    "gallery": [
+      "linear-gradient(160deg,#131F2E,#C7A55B 55%,#F5F3EC 150%)",
+      "linear-gradient(40deg,#131F2E,#C7A55B 55%,#F5F3EC 150%)",
+      "linear-gradient(260deg,#131F2E,#C7A55B 55%,#F5F3EC 150%)"
+    ],
+    "colorGalleries": {},
+    "stock": "made-to-order"
   }
 ]

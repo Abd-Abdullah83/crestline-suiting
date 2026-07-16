@@ -16,11 +16,12 @@
     if (!loader || loader.style.display === 'none' || loader.style.display === '') return;
 
     const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    // Hold time must be >= the mark's full draw-in animation (outline 0.5s +
-    // last tick at 0.70s delay + 0.22s duration = ~0.92s) plus a brief pause
-    // so the completed mark is visible before fading, not caught mid-draw.
-    const holdTime = reduceMotion ? 0 : 1050;
-    const fadeTime = reduceMotion ? 0 : 300;
+    // Hold time covers: the draw-in (outline 0.5s + last tick at 0.92s), then
+    // one full loop of the chasing-light sweep around the outline (starts at
+    // 0.5s, 1.6s per loop -> finishes a loop at 2.1s) so the loader always
+    // reads as "in motion," not a static logo that briefly flashed by.
+    const holdTime = reduceMotion ? 0 : 2300;
+    const fadeTime = reduceMotion ? 0 : 350;
 
     setTimeout(() => {
       loader.classList.add('is-hiding');

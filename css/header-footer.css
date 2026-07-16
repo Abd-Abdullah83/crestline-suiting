@@ -67,20 +67,14 @@
   letter-spacing: 0.04em;
   color: var(--c-ivory);
 }
-.logo-mark .eyelet-glyph {
-  width: 9px; height: 9px;
-  border: 1px solid var(--metal);
-  transform: rotate(45deg);
-  position: relative;
+.logo-mark .logo-diamond {
+  width: 22px; height: 22px;
   flex-shrink: 0;
-}
-.logo-mark .eyelet-glyph::after {
-  content: '';
-  position: absolute;
-  left: 50%; top: 50%;
-  width: 1px; height: 5px;
-  background: var(--metal);
-  transform: translate(-50%, -50%);
+  fill: none;
+  stroke: var(--metal);
+  stroke-width: 4.5;
+  stroke-linejoin: round;
+  stroke-linecap: round;
 }
 
 .header-icons {

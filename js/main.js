@@ -130,7 +130,7 @@
   const STOCK_INFO = {
     'in-stock': { text: 'In Stock', className: 'stock-in' },
     'low-stock': { text: 'Low Stock', className: 'stock-low' },
-    'made-to-order': { text: 'Made to Order · 17 Days', className: 'stock-made' },
+    'made-to-order': { text: 'Made to Order', className: 'stock-made' },
     'sold-out': { text: 'Sold Out', className: 'stock-out' }
   };
 

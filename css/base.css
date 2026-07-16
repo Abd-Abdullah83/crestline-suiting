@@ -314,7 +314,7 @@ button:not(.btn):active { transform: scale(0.95); }
   width: 68px;
   height: 68px;
   overflow: visible;
-  animation: blPulseRotate 2.6s var(--ease-signature) 1.15s infinite;
+  animation: blPulseRotate 2.6s var(--ease-signature) 0.95s infinite;
   transform-origin: 50% 50%;
 }
 .brand-loader-svg .bl-outline {
@@ -324,7 +324,7 @@ button:not(.btn):active { transform: scale(0.95); }
   stroke-linejoin: round;
   stroke-dasharray: 100;
   stroke-dashoffset: 100;
-  animation: blDraw 1.1s var(--ease-signature) forwards;
+  animation: blDraw 0.5s var(--ease-signature) forwards;
 }
 .brand-loader-svg .bl-tick {
   stroke: var(--c-brass);
@@ -332,11 +332,12 @@ button:not(.btn):active { transform: scale(0.95); }
   stroke-linecap: round;
   stroke-dasharray: 20;
   stroke-dashoffset: 20;
-  animation: blDraw 0.4s ease forwards;
+  animation: blDraw 0.22s ease forwards;
 }
-.brand-loader-svg .bl-tick-1 { animation-delay: 0.95s; }
-.brand-loader-svg .bl-tick-2 { animation-delay: 1.1s; }
-.brand-loader-svg .bl-tick-3 { animation-delay: 1.25s; }
+.brand-loader-svg .bl-tick-1 { animation-delay: 0.46s; }
+.brand-loader-svg .bl-tick-2 { animation-delay: 0.54s; }
+.brand-loader-svg .bl-tick-3 { animation-delay: 0.62s; }
+.brand-loader-svg .bl-tick-4 { animation-delay: 0.70s; }
 @keyframes blDraw { to { stroke-dashoffset: 0; } }
 @keyframes blPulseRotate {
   0%, 100% { transform: scale(1) rotate(0deg); }
@@ -390,3 +391,18 @@ html { scrollbar-width: thin; scrollbar-color: var(--c-brass) var(--c-ivory-soft
 .stock-badge.stock-made::before { background: var(--c-brass); }
 .stock-badge.stock-out { color: var(--text-muted); }
 .stock-badge.stock-out::before { background: var(--text-muted); }
+
+/* ==========================================================================
+   Email fallback links — a quiet secondary option under WhatsApp CTAs on
+   every form (Custom Order, product Request a Quote, Video Call, Contact),
+   since not every international buyer defaults to WhatsApp.
+   ========================================================================== */
+.form-alt-action {
+  text-align: center;
+  font-size: var(--fs-caption);
+  color: var(--text-muted);
+  margin-top: var(--sp-3);
+}
+.form-alt-action a { color: var(--c-oxblood); text-decoration: underline; }
+.on-dark .form-alt-action, .modal-panel .form-alt-action { color: var(--c-ivory); opacity: 0.7; }
+.on-dark .form-alt-action a, .modal-panel .form-alt-action a { color: var(--c-brass); }

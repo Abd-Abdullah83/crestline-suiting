@@ -143,11 +143,11 @@
 
     const buyBtn = document.querySelector('[data-open-buy]');
     if (!isPurchasable(product.stock)) {
-      buyBtn.textContent = 'Notify Me When Back in Stock';
+      buyBtn.textContent = 'Notify Me — In Stock Soon';
       buyBtn.classList.add('btn-outline-dark');
       buyBtn.classList.remove('btn-primary');
     } else {
-      buyBtn.textContent = 'Request a Quote — WhatsApp';
+      buyBtn.textContent = 'Request a Quote';
       buyBtn.classList.add('btn-primary');
       buyBtn.classList.remove('btn-outline-dark');
     }

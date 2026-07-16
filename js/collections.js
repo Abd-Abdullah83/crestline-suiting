@@ -15,9 +15,13 @@
     { slug: 'single-breasted', label: 'Single Breasted' },
     { slug: 'double-breasted', label: 'Double Breasted' },
     { slug: 'tuxedo', label: 'Tuxedo' },
+    { slug: 'slim-fit', label: 'Slim Fit' },
+    { slug: 'regular-fit', label: 'Regular Fit' },
+    { slug: 'classic-fit', label: 'Classic Fit' },
     { slug: 'business', label: 'Business Suit' },
     { slug: 'embroidered', label: 'Embroidered' },
     { slug: 'stone-work', label: 'Stone Work' },
+    { slug: 'customized', label: 'Customized' },
     { slug: 'new-arrivals', label: 'New Arrivals' }
   ];
 

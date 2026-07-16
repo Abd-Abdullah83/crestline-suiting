@@ -10,12 +10,14 @@
   'use strict';
 
   const WHATSAPP_NUMBER = '923286712746';
+  const BUSINESS_EMAIL = 'abd.mhr.83@gmail.com';
   let selectedPurpose = 'Factory & Production Tour';
 
   function init() {
     const purposeRow = document.querySelector('[data-giftcard-amounts]');
     const customInput = document.querySelector('[data-giftcard-custom]');
     const submitBtn = document.querySelector('[data-giftcard-submit]');
+    const emailLink = document.querySelector('[data-email-fallback]');
     if (!purposeRow || !submitBtn) return;
 
     purposeRow.querySelectorAll('[data-amount]').forEach((btn) => {
@@ -35,35 +37,52 @@
     });
 
     submitBtn.addEventListener('click', handleSubmit);
+    if (emailLink) emailLink.addEventListener('click', handleEmailFallback);
+  }
+
+  function collectFormData() {
+    return {
+      name: document.querySelector('[data-giftcard-name]').value.trim(),
+      phone: document.querySelector('[data-giftcard-phone]').value.trim(),
+      email: document.querySelector('[data-giftcard-email]').value.trim(),
+      preferredTime: document.querySelector('[data-giftcard-recipient]').value.trim(),
+      message: document.querySelector('[data-giftcard-message]').value.trim()
+    };
+  }
+
+  function buildMessage(data) {
+    return [
+      `Hi! I'd like to book a video call:`,
+      ``,
+      `*Purpose:* ${selectedPurpose}`,
+      data.preferredTime ? `*Preferred Date/Time:* ${data.preferredTime}` : '',
+      data.message ? `*Notes:* ${data.message}` : '',
+      ``,
+      `*My Details*`,
+      `Name: ${data.name}`,
+      `Phone: ${data.phone}`,
+      `Email: ${data.email || '—'}`
+    ].filter(Boolean).join('\n');
+  }
+
+  function handleEmailFallback(e) {
+    const data = collectFormData();
+    const link = e.currentTarget;
+    link.href = `mailto:${BUSINESS_EMAIL}?subject=${encodeURIComponent('Video Call Request — ' + selectedPurpose)}&body=${encodeURIComponent(buildMessage(data))}`;
   }
 
   function handleSubmit() {
-    const name = document.querySelector('[data-giftcard-name]').value.trim();
-    const phone = document.querySelector('[data-giftcard-phone]').value.trim();
-    const email = document.querySelector('[data-giftcard-email]').value.trim();
-    const preferredTime = document.querySelector('[data-giftcard-recipient]').value.trim();
-    const message = document.querySelector('[data-giftcard-message]').value.trim();
+    const data = collectFormData();
     const errorEl = document.querySelector('[data-giftcard-error]');
 
-    if (!name || !phone) {
+    if (!data.name || !data.phone) {
       errorEl.textContent = 'Please fill in your name and phone number so we can arrange your call.';
       errorEl.classList.add('is-visible');
       return;
     }
     errorEl.classList.remove('is-visible');
 
-    const waMessage = [
-      `Hi! I'd like to book a video call:`,
-      ``,
-      `*Purpose:* ${selectedPurpose}`,
-      preferredTime ? `*Preferred Date/Time:* ${preferredTime}` : '',
-      message ? `*Notes:* ${message}` : '',
-      ``,
-      `*My Details*`,
-      `Name: ${name}`,
-      `Phone: ${phone}`,
-      `Email: ${email || '—'}`
-    ].filter(Boolean).join('\n');
+    const waMessage = buildMessage(data);
 
     const submitBtn = document.querySelector('[data-giftcard-submit]');
     const originalText = submitBtn.textContent;

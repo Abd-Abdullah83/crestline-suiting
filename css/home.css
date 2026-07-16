@@ -232,6 +232,11 @@
   .collection-grid { grid-template-columns: repeat(2, 1fr); grid-template-rows: none; }
   .collection-tile.is-featured { grid-column: span 2; grid-row: span 1; height: 320px; }
   .collection-tile { height: 220px; }
+  .collection-tile .tile-label h3 { font-size: 1.2rem; line-height: 1.25; }
+  .collection-tile.is-featured .tile-label h3 { font-size: var(--fs-h4); }
+  .collection-tile .tile-label { align-items: flex-end; left: var(--sp-4); right: var(--sp-4); bottom: var(--sp-4); }
+  .collection-tile .tile-arrow { width: 28px; height: 28px; flex-shrink: 0; }
+  .collection-tile .tile-arrow svg { width: 12px; height: 12px; }
 }
 
 /* ---- Editorial / philosophy band ---- */

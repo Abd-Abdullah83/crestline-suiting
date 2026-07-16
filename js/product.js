@@ -9,6 +9,7 @@
   'use strict';
 
   const WHATSAPP_NUMBER = '923286712746';
+  const BUSINESS_EMAIL = 'abd.mhr.83@gmail.com';
   let product = null;
   let selectedColor = null;
   let selectedSize = null;
@@ -16,6 +17,10 @@
 
   function waLink(message) {
     return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+  }
+
+  function mailtoLink(subject, message) {
+    return `mailto:${BUSINESS_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`;
   }
 
   function renderNotFound() {
@@ -255,6 +260,7 @@
     const summary = overlay.querySelector('[data-order-summary]');
     const formView = overlay.querySelector('[data-buy-form-view]');
     const confirmView = overlay.querySelector('[data-buy-confirm-view]');
+    const emailLink = overlay.querySelector('[data-email-fallback]');
 
     function open() {
       if (!window.CrestlineSuiting.isPurchasable(product.stock)) {
@@ -278,17 +284,8 @@
       openBtn.focus();
     }
 
-    openBtn.addEventListener('click', open);
-    closeBtn.addEventListener('click', close);
-    overlay.addEventListener('click', (e) => { if (e.target === overlay) close(); });
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && overlay.classList.contains('is-open')) close();
-    });
-
-    form.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const data = Object.fromEntries(new FormData(form).entries());
-      const message = [
+    function buildQuoteMessage(data) {
+      return [
         `Hi! I'd like to request a quote:`,
         ``,
         `*${product.name}*`,
@@ -302,6 +299,26 @@
         `Address: ${data.address}`,
         `City: ${data.city}`
       ].join('\n');
+    }
+
+    openBtn.addEventListener('click', open);
+    closeBtn.addEventListener('click', close);
+    overlay.addEventListener('click', (e) => { if (e.target === overlay) close(); });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && overlay.classList.contains('is-open')) close();
+    });
+
+    if (emailLink) {
+      emailLink.addEventListener('click', () => {
+        const data = Object.fromEntries(new FormData(form).entries());
+        emailLink.href = mailtoLink(`Quote Request — ${product.name}`, buildQuoteMessage(data));
+      });
+    }
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const data = Object.fromEntries(new FormData(form).entries());
+      const message = buildQuoteMessage(data);
 
       // Confirmation state — clear feedback that the order was captured
       // before handing off to WhatsApp, rather than the modal just vanishing.
@@ -320,6 +337,7 @@
     const overlay = document.querySelector('[data-query-modal]');
     const closeBtn = overlay.querySelector('[data-modal-close]');
     const form = overlay.querySelector('form');
+    const emailLink = overlay.querySelector('[data-email-fallback]');
 
     function open() {
       overlay.classList.add('is-open');
@@ -335,6 +353,16 @@
       openBtn.focus();
     }
 
+    function buildQuestionMessage(data) {
+      return [
+        `Hi! I have a question about *${product.name}*:`,
+        ``,
+        data.message,
+        ``,
+        `— ${data.name}${data.phone ? ', ' + data.phone : ''}`
+      ].join('\n');
+    }
+
     openBtn.addEventListener('click', open);
     closeBtn.addEventListener('click', close);
     overlay.addEventListener('click', (e) => { if (e.target === overlay) close(); });
@@ -342,17 +370,17 @@
       if (e.key === 'Escape' && overlay.classList.contains('is-open')) close();
     });
 
+    if (emailLink) {
+      emailLink.addEventListener('click', () => {
+        const data = Object.fromEntries(new FormData(form).entries());
+        emailLink.href = mailtoLink(`Question — ${product.name}`, buildQuestionMessage(data));
+      });
+    }
+
     form.addEventListener('submit', (e) => {
       e.preventDefault();
       const data = Object.fromEntries(new FormData(form).entries());
-      const message = [
-        `Hi! I have a question about *${product.name}*:`,
-        ``,
-        data.message,
-        ``,
-        `— ${data.name}${data.phone ? ', ' + data.phone : ''}`
-      ].join('\n');
-      window.open(waLink(message), '_blank');
+      window.open(waLink(buildQuestionMessage(data)), '_blank');
       close();
     });
   }

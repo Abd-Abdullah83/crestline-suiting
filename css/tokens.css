@@ -47,7 +47,7 @@
   --fs-h3: 3rem;
   --fs-h2: 4.25rem;
   --fs-h1: 5.5rem;
-  --fs-hero: clamp(3rem, 7vw, 7.5rem);
+  --fs-hero: clamp(2.75rem, 5.5vw, 5.75rem);
 
   --lh-tight: 1.05;
   --lh-snug: 1.25;

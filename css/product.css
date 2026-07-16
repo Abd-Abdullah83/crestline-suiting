@@ -133,7 +133,7 @@
 
 /* ---- Actions ---- */
 .pd-actions { display: flex; gap: var(--sp-3); margin-top: var(--sp-7); flex-wrap: wrap; }
-.pd-actions .btn { flex: 1; min-width: 180px; }
+.pd-actions .btn { flex: 1; min-width: 160px; white-space: normal; text-align: center; line-height: 1.3; }
 .btn-wishlist-lg {
   width: 52px; height: 52px;
   flex: 0 0 auto !important;
@@ -223,7 +223,7 @@
 .form-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-3); }
 .form-summary { background: var(--c-ivory-soft); border-radius: var(--radius-sm); padding: var(--sp-4); font-size: var(--fs-caption); margin-bottom: var(--sp-5); }
 .form-summary strong { display: block; margin-bottom: var(--sp-1); font-size: var(--fs-body); }
-.modal-submit { width: 100%; margin-top: var(--sp-2); }
+.modal-submit { width: 100%; margin-top: var(--sp-2); white-space: normal; line-height: 1.3; }
 .modal-note { font-size: var(--fs-eyebrow); color: var(--text-muted); text-align: center; margin-top: var(--sp-3); letter-spacing: var(--ls-caption); text-transform: uppercase; }
 
 .modal-confirm {

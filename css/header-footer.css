@@ -8,11 +8,28 @@
 .announce-bar {
   background: var(--c-void);
   color: var(--metal);
-  text-align: center;
-  padding: var(--sp-2) var(--sp-4);
+  overflow: hidden;
+  padding-block: var(--sp-2);
+}
+.announce-bar-track {
+  display: flex;
+  width: max-content;
+  gap: var(--sp-8);
+  animation: announceMarquee 22s linear infinite;
+}
+.announce-bar-track span {
   font-size: var(--fs-eyebrow);
   letter-spacing: var(--ls-eyebrow);
   text-transform: uppercase;
+  white-space: nowrap;
+  padding-inline: var(--sp-4);
+}
+@keyframes announceMarquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .announce-bar-track { animation: none; }
 }
 
 .site-header {
@@ -129,8 +146,13 @@
 @media (max-width: 900px) {
   .nav-primary { display: none; }
   .nav-toggle { display: inline-flex; align-items: center; justify-content: center; }
-  .header-inner { grid-template-columns: auto 1fr auto; }
-  .logo-mark { justify-self: start; }
+  .header-inner { grid-template-columns: auto 1fr auto; gap: var(--sp-3); }
+  .logo-mark { justify-self: start; font-size: 1.15rem; gap: var(--sp-2); white-space: nowrap; letter-spacing: 0.01em; }
+  .logo-mark .logo-diamond { width: 18px; height: 18px; }
+  .header-icons { gap: var(--sp-3); }
+}
+@media (max-width: 400px) {
+  .logo-mark { font-size: 1rem; }
 }
 
 /* ---- Mobile drawer ---- */

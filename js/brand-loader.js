@@ -16,7 +16,10 @@
     if (!loader || loader.style.display === 'none' || loader.style.display === '') return;
 
     const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const holdTime = reduceMotion ? 0 : 400;
+    // Hold time must be >= the mark's full draw-in animation (outline 0.5s +
+    // last tick at 0.70s delay + 0.22s duration = ~0.92s) plus a brief pause
+    // so the completed mark is visible before fading, not caught mid-draw.
+    const holdTime = reduceMotion ? 0 : 1050;
     const fadeTime = reduceMotion ? 0 : 300;
 
     setTimeout(() => {

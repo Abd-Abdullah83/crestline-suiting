@@ -13,9 +13,8 @@
 }
 .announce-bar-track {
   display: flex;
-  width: max-content;
+  justify-content: center;
   gap: var(--sp-8);
-  animation: announceMarquee 22s linear infinite;
 }
 .announce-bar-track span {
   font-size: var(--fs-eyebrow);
@@ -23,6 +22,18 @@
   text-transform: uppercase;
   white-space: nowrap;
   padding-inline: var(--sp-4);
+}
+/* The text comfortably fits one line on desktop, so it stays still —
+   scrolling motion is reserved for mobile, where the strip is too narrow
+   to show it all at once. */
+.announce-bar-track span:last-child { display: none; }
+@media (max-width: 900px) {
+  .announce-bar-track {
+    justify-content: flex-start;
+    width: max-content;
+    animation: announceMarquee 22s linear infinite;
+  }
+  .announce-bar-track span:last-child { display: block; }
 }
 @keyframes announceMarquee {
   from { transform: translateX(0); }

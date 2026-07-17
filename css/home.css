@@ -7,7 +7,7 @@
   position: relative;
   height: 100vh;
   min-height: 620px;
-  margin-top: calc(-1 * var(--header-h));
+  margin-top: calc(-1 * (var(--header-h) + var(--announce-h)));
   overflow: hidden;
   background: var(--c-void);
 }
@@ -43,7 +43,7 @@
   position: relative;
   z-index: 3;
   width: 100%;
-  padding: calc(var(--header-h) + var(--sp-6)) var(--container-pad) var(--sp-7);
+  padding: calc(var(--header-h) + var(--announce-h) + var(--sp-6)) var(--container-pad) var(--sp-7);
   color: var(--c-ivory);
 }
 .hero-content .eyebrow { color: var(--c-rose-dust); margin-bottom: var(--sp-3); display: block; }
@@ -334,6 +334,12 @@
 }
 .insta-tile:hover .insta-overlay { background: rgba(15,13,14,0.35); opacity: 1; }
 .insta-tile .insta-overlay svg { width: 22px; height: 22px; stroke: currentColor; fill: none; }
+
+@media (hover: none) {
+  /* No hover on touch devices — show the platform icon at a quiet resting
+     opacity so tiles are identifiable without needing a tap-and-hold. */
+  .insta-tile .insta-overlay { opacity: 0.85; background: rgba(15,13,14,0.18); }
+}
 
 /* ---- Newsletter / contact band ---- */
 .contact-band {

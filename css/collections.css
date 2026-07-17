@@ -177,6 +177,12 @@
 .product-quickview:hover { background: var(--c-ivory); }
 .product-card:hover .product-quickview { opacity: 1; transform: translateY(0); }
 
+@media (hover: none) {
+  /* Touch devices have no hover state, so a hover-to-reveal button is
+     otherwise permanently invisible and untappable — show it plainly. */
+  .product-quickview { opacity: 1; transform: translateY(0); }
+}
+
 .product-info-link { display: block; color: inherit; }
 .product-info { padding-top: var(--sp-3); }
 .product-category { font-size: var(--fs-eyebrow); letter-spacing: var(--ls-eyebrow); text-transform: uppercase; color: var(--metal-text); }

@@ -74,6 +74,7 @@
   --container-pad: clamp(1.25rem, 4vw, 5rem);
   --header-h: 92px;
   --header-h-scrolled: 72px;
+  --announce-h: 34px;
 
   /* ---- Motion ---- */
   --ease-signature: cubic-bezier(0.65, 0, 0.35, 1);

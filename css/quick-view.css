@@ -46,7 +46,15 @@
 }
 .qv-close svg { width: 14px; height: 14px; stroke: var(--c-ivory); fill: none; }
 
-.qv-grid { display: grid; grid-template-columns: 1fr 1fr; }
+.qv-grid {
+  display: grid;
+  /* minmax(0, 1fr) rather than bare 1fr — bare 1fr uses an implicit
+     minmax(auto, 1fr), and .qv-media's aspect-ratio combined with a tall
+     .qv-info (lots of stacked content) was letting the image column claim
+     far more than its fair half, squeezing the info column down to ~28%
+     of the panel width. minmax(0, ...) forces a true even split. */
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
 @media (max-width: 640px) { .qv-grid { grid-template-columns: 1fr; } }
 
 .qv-media { position: relative; aspect-ratio: 3/4; box-shadow: inset 0 0 70px 14px rgba(15,13,14,0.38); }

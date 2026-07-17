@@ -83,6 +83,34 @@
 
 /* ---- Size guide table ---- */
 .size-table-wrap { overflow-x: auto; margin-block: var(--sp-6); }
+
+.table-scroll-hint { display: none; }
+
+@media (max-width: 640px) {
+  .table-scroll-hint {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-1);
+    justify-content: flex-end;
+    font-size: var(--fs-caption);
+    color: var(--text-muted);
+    margin-bottom: var(--sp-2);
+  }
+  .table-scroll-hint span { animation: scrollHintNudge 1.6s ease-in-out infinite; }
+  @keyframes scrollHintNudge {
+    0%, 100% { transform: translateX(0); }
+    50% { transform: translateX(4px); }
+  }
+  .size-table-wrap {
+    /* Fade the right edge so the cut-off columns visually read as
+       "more content here" rather than the table just stopping abruptly. */
+    -webkit-mask-image: linear-gradient(to right, #000 92%, transparent 100%);
+            mask-image: linear-gradient(to right, #000 92%, transparent 100%);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .table-scroll-hint span { animation: none; }
+  }
+}
 .size-table { width: 100%; border-collapse: collapse; min-width: 560px; }
 .size-table th, .size-table td { padding: var(--sp-4); text-align: center; border-bottom: 1px solid var(--c-line); font-size: var(--fs-caption); }
 .size-table th { text-transform: uppercase; letter-spacing: var(--ls-caption); font-size: var(--fs-eyebrow); color: var(--metal-text); font-weight: 700; text-align: center; }

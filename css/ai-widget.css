@@ -18,7 +18,7 @@
   border-radius: 999px;
   padding: 0.85rem 1.3rem 0.85rem 0.85rem;
   box-shadow: var(--shadow-lifted);
-  transition: transform var(--dur-fast) var(--ease-signature), background var(--dur-fast) var(--ease-signature);
+  transition: transform var(--dur-fast) var(--ease-signature), background var(--dur-fast) var(--ease-signature), opacity var(--dur-fast) var(--ease-signature);
 }
 .ai-fab:hover { transform: translateY(-2px); background: var(--c-oxblood); }
 .ai-fab .ai-fab-icon {
@@ -31,6 +31,7 @@
 .ai-fab .ai-fab-icon svg { width: 17px; height: 17px; stroke: var(--c-ivory); fill: none; }
 .ai-fab span { font-size: var(--fs-caption); font-weight: 600; letter-spacing: var(--ls-caption); text-transform: uppercase; white-space: nowrap; }
 .ai-fab.is-hidden { transform: scale(0); opacity: 0; pointer-events: none; }
+.ai-fab.is-near-footer { opacity: 0; pointer-events: none; transform: translateY(8px); }
 
 @media (max-width: 560px) {
   .ai-fab span { display: none; }

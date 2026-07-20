@@ -75,6 +75,7 @@
     mobileLabel.textContent = `Step ${state.step} of ${TOTAL_STEPS} — ${labels[state.step - 1]}`;
   }
 
+  let hasRenderedOnce = false;
   function showStep() {
     document.querySelectorAll('.builder-step').forEach((el) => {
       el.classList.toggle('is-active', Number(el.getAttribute('data-step')) === state.step);
@@ -82,7 +83,14 @@
     renderStepper();
     updateNavButtons();
     if (state.step === TOTAL_STEPS) renderReview();
-    window.scrollTo({ top: document.querySelector('.builder-panel').offsetTop - 100, behavior: 'smooth' });
+    // Scroll to the top of the panel when moving between steps, so the new
+    // step's content is in view — but not on the very first render, which
+    // would otherwise auto-scroll the page down the instant someone lands
+    // on the Custom Order page, before they've clicked anything.
+    if (hasRenderedOnce) {
+      window.scrollTo({ top: document.querySelector('.builder-panel').offsetTop - 100, behavior: 'smooth' });
+    }
+    hasRenderedOnce = true;
   }
 
   function updateNavButtons() {

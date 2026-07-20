@@ -6,6 +6,8 @@
    ========================================================================== */
 
 .announce-bar {
+  position: relative;
+  z-index: 101;
   background: var(--c-void);
   color: var(--metal);
   overflow: hidden;
@@ -13,8 +15,9 @@
 }
 .announce-bar-track {
   display: flex;
-  justify-content: center;
+  width: max-content;
   gap: var(--sp-8);
+  animation: announceMarquee 22s linear infinite;
 }
 .announce-bar-track span {
   font-size: var(--fs-eyebrow);
@@ -22,18 +25,6 @@
   text-transform: uppercase;
   white-space: nowrap;
   padding-inline: var(--sp-4);
-}
-/* The text comfortably fits one line on desktop, so it stays still —
-   scrolling motion is reserved for mobile, where the strip is too narrow
-   to show it all at once. */
-.announce-bar-track span:last-child { display: none; }
-@media (max-width: 900px) {
-  .announce-bar-track {
-    justify-content: flex-start;
-    width: max-content;
-    animation: announceMarquee 22s linear infinite;
-  }
-  .announce-bar-track span:last-child { display: block; }
 }
 @keyframes announceMarquee {
   from { transform: translateX(0); }
@@ -192,6 +183,8 @@
   box-shadow: -16px 0 48px rgba(0,0,0,0.4);
   transform: translateX(100%);
   transition: transform var(--dur-med) var(--ease-signature);
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
 }
 .mobile-drawer.is-open { transform: translateX(0); }
 
@@ -201,6 +194,12 @@
   justify-content: space-between;
   padding-bottom: var(--sp-6);
   border-bottom: 1px solid var(--c-line-dark);
+  position: sticky;
+  top: calc(-1 * var(--sp-5));
+  margin-top: calc(-1 * var(--sp-5));
+  padding-top: var(--sp-5);
+  background: var(--c-void);
+  z-index: 1;
 }
 .mobile-drawer-top .logo-mark { color: var(--c-ivory); font-size: 1.3rem; }
 

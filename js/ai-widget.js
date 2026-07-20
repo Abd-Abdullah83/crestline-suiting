@@ -193,10 +193,27 @@
     });
   }
 
+  function initFooterAvoidance(fab) {
+    const footer = document.querySelector('.site-footer');
+    if (!footer || !('IntersectionObserver' in window)) return;
+    // The FAB is fixed-position and floats over whatever scrolls beneath
+    // it — including the footer's own contact/support columns in that
+    // same bottom-right corner. Fade it out once the footer comes into
+    // view so it never sits on top of real content, and bring it back
+    // as soon as the user scrolls back up.
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        fab.classList.toggle('is-near-footer', entry.isIntersecting);
+      });
+    }, { rootMargin: '0px 0px -40px 0px', threshold: 0 });
+    observer.observe(footer);
+  }
+
   function init() {
     injectStyles();
     const { fab, panel } = injectMarkup();
     initEvents(fab, panel);
+    initFooterAvoidance(fab);
   }
 
   document.addEventListener('DOMContentLoaded', init);
